@@ -15,6 +15,16 @@ I'm a software developer who designs and builds modern web and mobile applicatio
 - 🔗 **APIs and backend:** reliable services, databases and integrations
 - 🎨 **UI design:** clean and simple layouts
 
+## 🧭 How I Work
+
+**Understand** → **Design** → **Build** → **Test** → **Improve**
+
+## 🌱 What I'm Focusing On
+
+- Building faster, more scalable web applications
+- Creating smooth cross-platform mobile experiences
+- Using AI tools to improve my development workflow
+
 ## 🛠️ My Tech Stack
 
 <h3 align="center">Frontend</h3>
