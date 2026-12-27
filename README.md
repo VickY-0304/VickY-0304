@@ -1,6 +1,8 @@
-# Hi, I'm Vignesh Kumar 👋
+![Header](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Vignesh%20Kumar&fontSize=50&fontColor=ffffff&animation=fadeIn)
 
-### Software Developer | Web & Mobile
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=800&color=2F81F7&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Vignesh+Kumar+%F0%9F%91%8B;Software+Developer;Web+%26+Mobile+Apps" alt="Typing animation" />
+</p>
 
 I design and develop modern applications with a focus on performance, usability and building meaningful digital experiences.
 
@@ -36,3 +38,5 @@ I design and develop modern applications with a focus on performance, usability 
 ![Cursor](https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white)
 ![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white)
 ![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
+
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer)
